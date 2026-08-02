@@ -13,6 +13,25 @@ This project demonstrates AI-assisted frontend development practices, clean codi
 - Git & GitHub
 - AI Coding Assistant
 
+## Getting Started
+
+1. Install required tools:
+   - Node.js 18+ and npm
+   - Git
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/<your-org>/<your-repo>.git
+   cd frontend-ai-capstone
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm start
+   ```
+
 ## Development Guidelines
 
 - Write clean and maintainable code
