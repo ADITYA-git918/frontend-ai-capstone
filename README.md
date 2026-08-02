@@ -18,3 +18,8 @@ This project demonstrates AI-assisted frontend development practices, clean codi
 - Write clean and maintainable code
 - Follow Conventional Commit standards
 - Review AI-generated code before accepting changes
+
+## Current Status
+
+Initial repository setup completed.
+Future assignments will expand this repository into the final capstone project.
