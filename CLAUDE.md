@@ -22,3 +22,10 @@ chore: configuration changes
 - Follow responsive design practices.
 - Explain major changes before implementation.
 - Review AI-generated code before merging.
+## AI Workflow
+
+The AI assistant should help with:
+- Understanding requirements
+- Suggesting improvements
+- Reviewing code quality
+- Maintaining project consistency
